@@ -1,0 +1,51 @@
+{
+ "team": 17,
+ "day": 1,
+ "tag": "demo",
+ "note": "shipped demo models, defaults",
+ "source": "board",
+ "valid": false,
+ "problems": [
+  "the board sent nothing for 30 s",
+  "no summary from the board (it reset, or the stream was cut)"
+ ],
+ "hub_problems": [],
+ "created": "2026-12-09T16:56:02",
+ "kit": "2026-12-02",
+ "scene": {
+  "file": "scene_17.npz",
+  "sha256_12": "af76918a584c"
+ },
+ "info": {
+  "word_model": "demo",
+  "word_type": "int8",
+  "word_bits": 8,
+  "word_bytes": 43416,
+  "word_place": "flash",
+  "word_kernel": "c",
+  "gesture_model": "demo",
+  "gesture_type": "int8",
+  "gesture_bits": 8,
+  "gesture_bytes": 41048,
+  "gesture_place": "flash",
+  "gesture_kernel": "c",
+  "espnn": "no",
+  "cpu_mhz": 240,
+  "sram_free": 332252,
+  "sram_largest": ""
+ },
+ "settings": "SETTINGS word_hop=10 word_thr=0.800 word_need=2 word_cool=1.00 gest_hop=10 gest_thr=0.800 gest_need=2 gest_cool=2.00 awake=6.00",
+ "speed": 1.0,
+ "seconds": 60.0,
+ "events": [],
+ "actions": [],
+ "hub_replies": [],
+ "summary": {},
+ "laptop": {
+  "bytes_sent": 1018356,
+  "wall_s": 30.04,
+  "late_max_s": 0.076,
+  "frames_dropped_from_board": 0,
+  "resyncs": 0
+ }
+}
